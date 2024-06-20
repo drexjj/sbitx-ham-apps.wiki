@@ -2,8 +2,8 @@
 
 ### To install on your system:
 
-Open the web browser on your sBitx and download this release.
-Open terminal and copy/paste this line.
+Open the web browser on your sBitx to this wiki page.
+Open terminal and copy/paste this line below.
 
 ```console
 cd Downloads/ && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/fd64hotfix1.deb && sudo dpkg -i fd64hotfix1.deb 
