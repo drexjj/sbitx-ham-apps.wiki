@@ -1,4 +1,4 @@
-### This the first hotfix for the sBitx 64 bit release code name "Field Day"
+### This the first hotfix for the sBitx 64 bit release, code name, "Field Day"
 
 ### To install on your system:
 
