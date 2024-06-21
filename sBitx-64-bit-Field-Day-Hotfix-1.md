@@ -16,5 +16,5 @@ Reboot your system after the install is complete.
 
 - Reorganizes the menu items for sBitx and sBitx Toolbox to the Ham Radio menu
 - Adds a shortcut to the Ham Radio menu on the desktop
-- Moved Freedv to Ham Radio menu
+- Moves Freedv to Ham Radio menu
 - Adds a sBitx shortcut on the menu bar
