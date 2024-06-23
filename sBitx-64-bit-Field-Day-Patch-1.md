@@ -7,7 +7,8 @@ Open the web browser on your sBitx to this wiki page.
 Open terminal and copy/paste this line below.
 
 ```console
-cd Downloads/ && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/sb64prodpatch0624/patch1.sh && ./patch1.sh
+cd ~/Downloads && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/sb64prodpatch0624/patch1.sh -O patch1.sh && chmod +x patch1.sh && ./patch1.sh
+
 ```
 
 Reboot your system after the install is complete.
