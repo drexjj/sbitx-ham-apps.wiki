@@ -4,10 +4,10 @@ There are some changes from the Pi 4 to the Pi 5 that builders need to be aware 
 2. The display connector on the Pi 5 is a 22 pin FPC connector VS the Pi 4 15 pin connector. The appropriate display cable needs to be purchased for us with the official, 7 inch Raspberry Pi display. The appropriate cable is seen [HERE](https://www.raspberrypi.com/products/display-cable/?variant=display-cable-std-mini-500)
 3. The Pi 5 creates a lot more heat! You will need an active cooling solution inside the radio to keep the Pi at a reasonable temperature.
 4. The display driver used on the Pi 5 is different from the Pi 4. The boot config needs to be changed to KMS instead of FKMS. This is located in boot/firmware/config.txt
-```console
-# Enable DRM VC4 V3D driver
-dtoverlay=vc4-kms-v3d,noaudio
-```
+    ```console
+    # Enable DRM VC4 V3D driver
+    dtoverlay=vc4-kms-v3d,noaudio
+    ```
 
 
 More information will be provided during testing phase.
