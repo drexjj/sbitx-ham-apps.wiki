@@ -1,0 +1,12 @@
+There are some changes from the Pi 4 to the Pi 5 that builders need to be aware of.
+
+1. The Pi 5 draws more current than the Pi 4, so a 5 amp regulator needs to be purchased and voltage set to 5.3v. The appropriate regulator board can be purchased from [HERE](https://www.amazon.com/gp/product/B07P663XJV?th=1). You can run **vcgencmd pmic_read_adc** from terminal to check for under-voltage warnings.
+2. The display connector on the Pi 5 is a 22 pin FPC connector VS the Pi 4 15 pin connector. The appropriate display cable needs to be purchased for us with the official, 7 inch Raspberry Pi display. The appropriate cable is seen [HERE](https://www.raspberrypi.com/products/display-cable/?variant=display-cable-std-mini-500)
+3. The display driver used on the Pi 5 is different from the Pi 4. The boot config needs to be changed to KMS instead of FKMS. This is located in boot/firmware/config.txt
+```console
+# Enable DRM VC4 V3D driver
+dtoverlay=vc4-kms-v3d,noaudio
+```
+
+
+More information will be provided during testing phase.
