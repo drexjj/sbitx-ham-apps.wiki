@@ -2,7 +2,7 @@
 
 ```console
 sudo apt update
-sudo apt install unclutter
+sudo apt install unclutter -y
 unclutter -idle 0
 sudo nano /etc/xdg/lxsession/LXDE/autostart
 ```
