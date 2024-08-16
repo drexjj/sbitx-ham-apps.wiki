@@ -1,5 +1,12 @@
 This method allows the ability to reflash any valid sBitx OS IMG file to your internal SD card without opening the case.
 
+Please Note:
+
+This method is not fool proof so please use at your own risk. If you run into issues, then the case will need to be opened and the SD card will need to be reflashed using the traditional method.
+
+
+
+
 Required:
 * Blank USB storage drive 32GB or larger
 * sBitx OS IMG file
