@@ -11,9 +11,9 @@ This process takes about 20 minutes from start to finish.
 
 
 1. Download the 64 bit file from https://drive.google.com/file/d/1iKBfC7EXmpYPN3J1Kgc4rJ3MWm7F6KCJ
-2. Extract sb64p1.img from the sb64p1.img.xz file
+2. Extract **sb64p1.img** from the **sb64p1.img.xz** file using 7Zip or another archive utility
 3. Insert the blank USB storage drive in your computer
-4. Copy the sb64p1.img to the USB storage drive
+4. Copy the **sb64p1.img** file to the USB storage drive
 5. Eject/Remove the USB storage drive from the computer
 6. Power up your sBitx
 7. Place the USB storage drive into an open USB port on the sBitx
