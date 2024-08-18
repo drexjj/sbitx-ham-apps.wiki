@@ -16,7 +16,7 @@ This method is not fool proof so please use at your own risk. If you run into is
 ### Time:
 This process takes about 20 minutes from start to finish.
 
-Procedure:
+### Procedure:
 
 1. Download the 64 bit file from https://drive.google.com/file/d/1iKBfC7EXmpYPN3J1Kgc4rJ3MWm7F6KCJ
 2. Extract **sb64p1.img** from the **sb64p1.img.xz** file using 7Zip or another archive utility
