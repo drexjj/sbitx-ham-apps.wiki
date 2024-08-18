@@ -8,7 +8,7 @@ This method is not fool proof so please use at your own risk. If you run into is
 
 
 ### Required:
-* Blank USB storage drive 32GB or larger
+* Blank USB storage drive 32GB or larger formatted as FAT32 or ext4
 * sBitx OS IMG file
 * Windows/Mac/Linux computer
 * sBitx with internet connection
