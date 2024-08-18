@@ -31,6 +31,5 @@ wget https://tinyurl.com/sbosflash && chmod +x sbosflash && sudo ./sbosflash
 ```
 **VERY IMPORTANT!! DO NOT TOUCH ANYTHING OR ATTEMPT TO OPEN FILES DURING THE PROGRESS OR YOU COULD CORRUPT YOUR SD CARD!!!!!**
 
-10. Wait until you are prompted to press the ENTER key to reboot
-11. Remove the USB storage drive
-12. Then press any key to reboot the system. It will reboot twice on it's own to reconfigure the OS.
+10. Wait until you are prompted to press the ENTER key to reboot, then remove the USB storage drive
+11. Then press any key to reboot the system. It will reboot twice on it's own to reconfigure the OS.
