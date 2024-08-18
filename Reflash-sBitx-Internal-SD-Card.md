@@ -1,21 +1,22 @@
 This method allows the ability to reflash any valid sBitx OS IMG file to your internal SD card without opening the case.
 
-Please Note:
+### Please Note:
 
-This method is not fool proof so please use at your own risk. If you run into issues, then the case will need to be opened and the SD card will need to be reflashed using the traditional method.
-
-
+This method is not fool proof so please use at your own risk. If you run into issues, then the case will need to be opened and the SD card will need to be reflashed using the traditional method. You can also try power cycling the sBitx again to see if it clears up.
 
 
-Required:
+
+
+### Required:
 * Blank USB storage drive 32GB or larger
 * sBitx OS IMG file
 * Windows/Mac/Linux computer
 * sBitx with internet connection
 
-Time:
+### Time:
 This process takes about 20 minutes from start to finish.
 
+Procedure:
 
 1. Download the 64 bit file from https://drive.google.com/file/d/1iKBfC7EXmpYPN3J1Kgc4rJ3MWm7F6KCJ
 2. Extract **sb64p1.img** from the **sb64p1.img.xz** file using 7Zip or another archive utility
