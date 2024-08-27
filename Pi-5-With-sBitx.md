@@ -8,6 +8,6 @@ There are some changes from the Pi 4 to the Pi 5 that builders need to be aware 
     # Enable DRM VC4 V3D driver
     dtoverlay=vc4-kms-v3d,noaudio
     ```
-
+5. The side panel of the V2 and V3 case will need to be modified to fit the layout of the Pi 5.
 
 More information will be provided during testing phase.
