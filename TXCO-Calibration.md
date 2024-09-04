@@ -22,7 +22,7 @@ Line 44-46 is where to find the code that needs adjustment.
 int xtal_freq_calibrated = 25000000; // tcxo
 ```
 
-int xtal_freq_calibrated = 25000000; // tcxo is the exact line you need to change.
+**int xtal_freq_calibrated = 25000000; // tcxo** is the exact line you need to change.
 
 This is in HZ, so 25000000 is 25 MHZ. Your XTAL might be off by 20 Zz or so in either direction.
 
