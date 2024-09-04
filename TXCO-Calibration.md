@@ -24,6 +24,6 @@ int xtal_freq_calibrated = 25000000; // tcxo
 
 **int xtal_freq_calibrated = 25000000; // tcxo** is the exact line you need to change.
 
-This is in HZ, so 25000000 is 25 MHZ. Your XTAL might be off by 20 Zz or so in either direction.
+This is in HZ, so 25000000 is 25 MHZ. Your XTAL might be off by 20 Hz or so in either direction.
 
 To adjust this for a deviation of 20 Hz, enter 25000020 or 24999980 and retest.
