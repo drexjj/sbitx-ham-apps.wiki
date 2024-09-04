@@ -14,7 +14,7 @@ MAKE A BACKUP OF THIS FILE FIRST BEFORE CHANGING IT!!!
 
 The TXCO clock frequency requires a change to **si5351v2.c** (for V2 and V3 radios) and then the application must be recompiled using **./build sbitx**. You can simply adjust the clock frequency in the file and test with equipment such as a lab grade signal generator.
 
-Line 44-46 is where to make the changes.
+Line 44-46 is where to find the code that needs adjustment.
 
 ```console
 #define PLLFREQ (xtal_freq_calibrated * PLL_N)
