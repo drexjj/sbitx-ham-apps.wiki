@@ -1,6 +1,6 @@
 # WARNING!!! NOT FOR FAINT OF HEART!! THIS COULD RUIN YOUR RADIO!! USE AT YOUR OWN RISK!!!
 
-You can use this method to calibrate your TXCO and fine-tune your radio for more accurate RX/TX.
+You can use this method to calibrate your TCXO and fine-tune your radio for more accurate RX/TX.
 
 Or..
 
