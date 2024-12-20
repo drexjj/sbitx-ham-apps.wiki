@@ -7,5 +7,5 @@ It addresses misconfigurations in QSSTV sound output and USB headset device mapp
 Copy and Paste this command string in terminal:
 
 ```console
-cd sbitx-ham-apps && .\update && .\elf-hotfix1
+cd sbitx-ham-apps && ./update && ./elf-hotfix1
 ```
